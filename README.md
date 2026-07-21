@@ -263,7 +263,3 @@ The system can be extended with:
 - Book reservations
 - Search by title, author, or category
 - Admin and member roles
-
-## Author
-
-Chandrika Koppad
