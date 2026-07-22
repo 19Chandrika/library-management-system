@@ -240,15 +240,15 @@ The demo application:
 Book added successfully: Clean Code
 Book added successfully: Effective Java
 
-Member registered successfully: Chandrika
+Member registered successfully: user_name
 
-Book issued successfully: Clean Code -> Chandrika
+Book issued successfully: Clean Code -> user_name
 
 Error: Book is currently issued: B001
 
 Book returned successfully: Clean Code
 
-Book issued successfully: Clean Code -> Chandrika
+Book issued successfully: Clean Code -> user_name
 ```
 
 ## Future Enhancements
