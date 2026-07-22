@@ -37,8 +37,8 @@ public class Main {
 
         Member member = new Member(
                 "M001",
-                "Chandrika",
-                "chandrika@example.com"
+                "user_name",
+                "user@example.com"
         );
 
         libraryService.registerMember(member);
